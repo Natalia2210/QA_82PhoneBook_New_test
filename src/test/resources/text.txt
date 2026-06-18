@@ -1,0 +1,3 @@
+./gradlew clean test
+./gradlew clean qa
+./gradlew clean qa -Pbrowser=firefox
